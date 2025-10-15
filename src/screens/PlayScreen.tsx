@@ -296,7 +296,7 @@ const styles = StyleSheet.create({
 
   bottom: { width: '100%', alignItems: 'center' },
   homeBtnBig: {
-    backgroundColor: '#68C142',
+    backgroundColor: '#59b72dff',
     paddingHorizontal: 40,
     paddingVertical: 18,
     borderRadius: 24,

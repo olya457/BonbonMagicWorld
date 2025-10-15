@@ -323,7 +323,7 @@ const styles = StyleSheet.create({
   achTextTitle: { color: '#333', fontWeight: '900', fontSize: 13, marginBottom: 2 },
   achText: { color: '#4A4A4A', fontSize: 12, lineHeight: 15 },
   homeBtn: {
-    backgroundColor: '#68C142',
+    backgroundColor: '#59b72dff',
     paddingHorizontal: 28,
     paddingVertical: 12,
     borderRadius: 22,
