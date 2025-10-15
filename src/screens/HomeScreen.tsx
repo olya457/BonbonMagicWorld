@@ -339,7 +339,7 @@ const styles = StyleSheet.create({
   bg: { flex: 1 },
   topRow: { width: '100%', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   topActions: { flexDirection: 'row', alignItems: 'center' },
-  infoBox: { backgroundColor: '#FFFFFF', flexDirection: 'row', alignItems: 'center' },
+  infoBox: { backgroundColor: '#e6cacaff', flexDirection: 'row', alignItems: 'center' },
   infoText: { color: '#F954A7', fontWeight: '700' },
   centerWrap: { flex: 1, alignItems: 'center', justifyContent: 'center' },
   panelInner: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, alignItems: 'center', justifyContent: 'flex-end' },
