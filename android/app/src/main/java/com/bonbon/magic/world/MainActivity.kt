@@ -1,4 +1,4 @@
-package com.bonbonmagicworld
+package com.bonbon.magic.world
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

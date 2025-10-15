@@ -1,4 +1,4 @@
-package com.bonbonmagicworld
+package com.bonbon.magic.world
 
 import android.app.Application
 import com.facebook.react.PackageList
